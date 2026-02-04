@@ -1,0 +1,78 @@
+# Build outputs
+build/
+dist/
+target/
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IDE / Editor files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# Package files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration files (add specific ones as needed)
+config.local.js
+config.local.py
+settings.local.json
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+*.cover
+
+# Documentation build
+docs/_build/
+site/
+
+# Virtual environments
+venv/
+env/
+.venv/

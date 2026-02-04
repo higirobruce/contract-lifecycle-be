@@ -1,0 +1,18 @@
+import { Module } from '@nestjs/common';
+import { MulterModule } from '@nestjs/platform-express';
+import { memoryStorage } from 'multer';
+import { UploadsController } from './uploads.controller';
+import { UploadsService } from './uploads.service';
+import { GridFsService } from './gridfs.service';
+
+@Module({
+  imports: [
+    MulterModule.register({
+      storage: memoryStorage(),
+    }),
+  ],
+  controllers: [UploadsController],
+  providers: [UploadsService, GridFsService],
+  exports: [GridFsService],
+})
+export class UploadsModule {}
